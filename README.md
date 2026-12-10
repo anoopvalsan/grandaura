@@ -23,6 +23,7 @@ The form posts to FormSubmit for delivery to `anoopvalsan@gmail.com`. The recipi
 GrandAura-specific capacities, amenities, testimonials, location and claims are intentionally not invented. The photographs are illustrative Unsplash imagery and labelled accordingly. Replace the images with licensed GrandAura photographs before presenting them as the actual venue. Inspiration: https://meenooz.com/; no source text or venue claims were copied.
 
 Image sources:
+- Hero: https://images.unsplash.com/photo-1519225421980-715cb0215aed
 - https://images.unsplash.com/photo-1519167758481-83f550bb49b3
 - https://images.unsplash.com/photo-1511795409834-ef04bbd61622
 - https://images.unsplash.com/photo-1475721027785-f74eccf877e2
