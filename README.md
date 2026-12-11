@@ -29,3 +29,5 @@ Image sources:
 - https://images.unsplash.com/photo-1475721027785-f74eccf877e2
 
 Fonts: DM Sans and Manrope via Google Fonts. Icons: inline SVG, no icon dependency. Animations respect reduced-motion preferences. Gallery uses a keyboard-accessible native dialog.
+
+About-section image: AI-generated illustrative Kerala wedding hall, created with the built-in image generation tool. Not an actual venue photograph.

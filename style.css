@@ -15,3 +15,11 @@
 @media(max-width:1100px) and (min-width:801px){.detail-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:480px){.detail-grid article{padding:25px 22px;grid-template-columns:51px 1fr;column-gap:17px}.detail-grid article h3{margin:1px 0 14px}.detail-grid article p{grid-column:1/-1;margin-top:18px}.experience:before{background-size:450px 500px;background-position:right -190px top 0}}
 @media(prefers-reduced-motion:reduce){.detail-grid article:hover{transform:none}}
+
+/* Unified dark icon surfaces with light artwork */
+.icon,.icon.coral,.icon.lilac,.icon.gold,.icon.mint,.experience .eyebrow .icon,.detail-grid article .icon{background:#142f32;color:#fff0e9;border:1px solid #ffffff30;box-shadow:0 6px 18px #102c3024}
+.detail-grid article .icon{background:#0b2428;color:#fff0e9;border-color:#ef846f65}
+.brand svg{stroke:#fff0e9;background:#142f32;border-radius:9px;padding:3px}
+.link-dot{background:#142f32;color:#fff0e9}
+.circle-plus{background:#142f32;color:#fff0e9}
+.space-card:hover .circle-plus{background:#21464b}
